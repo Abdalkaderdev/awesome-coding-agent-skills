@@ -22,6 +22,8 @@
     { "id": "lists", "title": "Other lists", "description": "Related curated lists." }
   ],
   "entries": [
+    { "repo": "ParthJadhav/app-store-screenshots", "category": "skills", "agents": ["claude-code", "codex", "gemini-cli", "cursor"], "description": "Build a local editor for localized App Store and Google Play screenshots." },
+    { "repo": "ParthJadhav/ios-marketing-capture", "category": "skills", "agents": ["claude-code", "codex", "gemini-cli", "cursor"], "description": "Capture SwiftUI screens across locales with repeatable sample data in the iOS Simulator." },
     { "repo": "anthropics/skills", "category": "skills", "agents": ["claude-code", "codex", "gemini-cli", "cursor"], "description": "Anthropic's reference skills, including docx, pptx, xlsx and pdf." },
     { "repo": "openai/skills", "category": "skills", "agents": ["codex"], "description": "OpenAI's skills catalog for Codex." },
     { "repo": "addyosmani/agent-skills", "category": "skills", "agents": ["claude-code", "codex", "gemini-cli", "cursor"], "description": "Engineering skills: specs, testing, code review, performance." },
