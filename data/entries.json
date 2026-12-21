@@ -326,6 +326,7 @@
     { "repo": "travisvn/awesome-claude-skills", "category": "lists", "agents": ["claude-code"], "description": "Curated Claude skills and resources." },
     { "repo": "BehiSecc/awesome-claude-skills", "category": "lists", "agents": ["claude-code"], "description": "Curated list of Claude skills." },
     { "repo": "heilcheng/awesome-agent-skills", "category": "lists", "agents": ["claude-code", "codex"], "description": "Tutorials, guides and directories for agent skills." },
-    { "repo": "hashgraph-online/awesome-codex-plugins", "category": "lists", "agents": ["codex"], "description": "Curated Codex plugins, skills and resources." }
+    { "repo": "hashgraph-online/awesome-codex-plugins", "category": "lists", "agents": ["codex"], "description": "Curated Codex plugins, skills and resources." },
+    { "repo": "The-Web-Scraping-Insider/awesome-web-scraping-skills", "category": "lists", "agents": ["claude-code", "codex", "gemini-cli", "cursor"], "description": "Curated list of Agent Skills for web scraping, crawling and browser automation." }
   ]
 }
